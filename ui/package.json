@@ -1,0 +1,16 @@
+{
+  "name": "ledger-desk-ui",
+  "private": true,
+  "scripts": {
+    "build": "esbuild main.jsx --bundle --external:/inter.woff2 --minify --outfile=../src/main/resources/static/app.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.5",
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
